@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545579829244",
+    "project_id": "tukarhobi",
+    "storage_bucket": "tukarhobi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545579829244:android:e32777ad66f4dc08641479",
+        "android_client_info": {
+          "package_name": "com.example.tukarhobi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFU4G0BMeSm4dQ0Fsu8YnAkRPsqwiJBRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
